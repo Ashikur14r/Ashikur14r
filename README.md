@@ -1,5 +1,5 @@
 
-<h1 align="center">Assalamualaikum, I am Ashikur Rahman! 👋</h1>
+<h1 align="center">Assalamualaikum, I am Ashikur Rahman! 👋 </h1>
 
 <p align="center">
   <strong>
