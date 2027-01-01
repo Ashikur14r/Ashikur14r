@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Terminal: Ashikur Rahman, aspiring DevOps and Cloud Engineer in Dhaka, Bangladesh">
+  <defs>
+    <clipPath id="c0"><rect x="58" y="58" height="26" width="0"><animate attributeName="width" from="0" to="62" begin="0.40s" dur="0.48s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c1"><rect x="58" y="114" height="26" width="0"><animate attributeName="width" from="0" to="130" begin="1.40s" dur="0.62s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c2"><rect x="58" y="170" height="26" width="0"><animate attributeName="width" from="0" to="142" begin="2.55s" dur="0.68s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="58" y="226" height="26" width="0"><animate attributeName="width" from="0" to="120" begin="3.78s" dur="0.58s" fill="freeze"/></rect></clipPath>
+  </defs>
+  <style>
+    text { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; }
+    .p { fill: #3fb950; font-weight: 700; }
+    .cmd { fill: #e6edf3; }
+    .out { fill: #8b949e; }
+    .hi { fill: #36bcf7; font-weight: 700; }
+    .ok { fill: #3fb950; font-weight: 700; }
+    .show { opacity: 0; animation: show 0.01s linear forwards; }
+    @keyframes show { to { opacity: 1; } }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <rect width="900" height="340" rx="14" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="899" height="339" rx="14" fill="none" stroke="#30363d"/>
+  <path d="M14 0.5h872a13.5 13.5 0 0 1 13.5 13.5v26H0.5V14A13.5 13.5 0 0 1 14 0.5z" fill="#161b22"/>
+  <line x1="0" y1="40.5" x2="900" y2="40.5" stroke="#30363d"/>
+  <circle cx="24" cy="20" r="6.5" fill="#ff5f57"/>
+  <circle cx="46" cy="20" r="6.5" fill="#febc2e"/>
+  <circle cx="68" cy="20" r="6.5" fill="#28c840"/>
+  <text x="450" y="25" text-anchor="middle" style="font: 500 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b949e;">ashikur@dhaka: ~</text>
+
+  <text x="32" y="76" class="p">$</text>
+  <text x="58" y="76" class="cmd" clip-path="url(#c0)">whoami</text>
+  <text x="58" y="103" class="out show" style="animation-delay: 1.05s;">ashikur rahman · cse student · aspiring devops &amp; cloud engineer · dhaka, bd</text>
+
+  <text x="32" y="132" class="p">$</text>
+  <text x="58" y="132" class="cmd" clip-path="url(#c1)">cat focus.txt</text>
+  <text x="58" y="159" class="out show" style="animation-delay: 2.20s;">linux · networking · bash · git · python · aws cloud fundamentals · sre</text>
+
+  <text x="32" y="188" class="p">$</text>
+  <text x="58" y="188" class="cmd" clip-path="url(#c2)">ls ~/projects</text>
+  <text x="58" y="215" class="hi show" style="animation-delay: 3.40s;">GridForge/  TrustChain/  night-watch-api/  Coaching-OS/  linux-system-monitor/</text>
+
+  <text x="32" y="244" class="p">$</text>
+  <text x="58" y="244" class="cmd" clip-path="url(#c3)">echo $STATUS</text>
+  <text x="58" y="271" class="ok show" style="animation-delay: 4.55s;">open to devops, cloud &amp; web opportunities · ashikur14r@gmail.com ✓</text>
+
+  <g class="show" style="animation-delay: 4.95s;">
+    <text x="32" y="302" class="p">$</text>
+    <rect x="58" y="287" width="10" height="19" fill="#36bcf7" class="blink"/>
+  </g>
+</svg>

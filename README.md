@@ -1,48 +1,26 @@
 
-<h1 align="center">Assalamualaikum, I am Ashikur Rahman! 👋 </h1>
+<img src="assets/hero.svg" alt="Ashikur Rahman — Aspiring DevOps and Cloud Engineer. Animated 3D DevOps scene showing requests flowing through Linux, CI/CD, and AWS nodes." width="100%">
 
 <p align="center">
-  <strong>
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Aspiring+DevOps+Engineer;Cloud+Engineering+Learner;SRE+Learner;Automation+Enthusiast" alt="Typing animation" />
-  </strong><br>
-  <span>Linux • Networking • Bash • Git • Cloud Fundamentals</span>
+  <a href="https://ashikur14r.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ashikur14r/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://dev.to/ashikur14r"><img src="https://img.shields.io/badge/Blog-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="Blog" /></a>
+  <a href="mailto:ashikur14r@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-opportunities-2ea44f?style=for-the-badge" alt="Open to opportunities" />
 </p>
 
 <p align="center">
-  <strong>Automating infrastructure. Building reliable systems. Learning every day.</strong>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ashikur14r/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://ashikur14r.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://dev.to/ashikur14r">
-    <img src="https://img.shields.io/badge/Blog-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="Blog" />
-  </a>
-  <a href="mailto:ashikur14r@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ashikur14r&label=Profile+Views&color=58A6FF&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Ashikur14r&label=Profile+Views&color=0e75b6&style=flat-square" alt="Profile views" />
 </p>
 
 ---
 
 ## 👋 About Me
 
-I’m an aspiring DevOps and Cloud Engineer focused on automation and reliable systems. I’m strengthening my Linux and networking skills through hands-on projects as I work toward DevOps, cloud engineering, and site reliability engineering (SRE).
-
-- 🎓 Computer Science and Engineering student
-- ✅ Completed foundational modules in Linux, Git & GitHub, and networking
-- 🛠️ Currently building an automated local web server provisioning project
-- ☁️ Next learning module: AWS Cloud Fundamentals
-- 💡 Interested in infrastructure automation, observability, and reliability
-- 📫 Reach me at [ashikur14r@gmail.com](mailto:ashikur14r@gmail.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img src="assets/terminal-light.svg" alt="Terminal: whoami prints Ashikur Rahman, CSE student and aspiring DevOps and Cloud Engineer in Dhaka, Bangladesh." width="100%">
+</picture>
 
 > *“Reliability is not an accident. It's engineered.”*
 
