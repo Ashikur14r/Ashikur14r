@@ -79,17 +79,7 @@ I’m an aspiring DevOps and Cloud Engineer focused on automation and reliable s
 
 ---
 
-
----
-
-
-
 ## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ashikur14r&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="170" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashikur14r&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Most used languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Ashikur14r&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
