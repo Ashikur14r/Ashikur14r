@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 318" width="900" height="318" role="img" aria-label="Certifications and AWS Certification Goals for Ashikur Rahman">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .pulse-cyan { animation: pulse 2.2s ease-in-out infinite; }
+    .pulse-violet { animation: pulse 2.2s 0.7s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+  </style>
+
+  <rect width="900" height="318" rx="14" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="899" height="317" rx="14" fill="none" stroke="#30363d"/>
+  <path d="M14 0.5h872a13.5 13.5 0 0 1 13.5 13.5v26H0.5V14A13.5 13.5 0 0 1 14 0.5z" fill="#161b22"/>
+  <line x1="0" y1="40.5" x2="900" y2="40.5" stroke="#30363d"/>
+  <circle cx="24" cy="20" r="6.5" fill="#ff5f57"/>
+  <circle cx="46" cy="20" r="6.5" fill="#febc2e"/>
+  <circle cx="68" cy="20" r="6.5" fill="#28c840"/>
+  <text x="450" y="25" text-anchor="middle" font-size="13" fill="#8b949e">ashikur@dhaka: ~/certifications</text>
+
+  <!-- COMPLETED -->
+  <text x="34" y="72" font-size="11.5" font-weight="700" fill="#3fb950" letter-spacing="1.4">COMPLETED</text>
+
+  <!-- Row 1 -->
+  <circle cx="44" cy="100" r="8" fill="#3fb950" fill-opacity="0.16"/>
+  <text x="44" y="104" text-anchor="middle" font-size="11" font-weight="700" fill="#3fb950">✓</text>
+  <text x="64" y="104" class="sans" font-size="15" font-weight="600" fill="#e6edf3">Introduction to Cloud Computing</text>
+  <text x="392" y="104" font-size="12.5" fill="#8b949e">IBM SkillsBuild</text>
+  <rect x="752" y="87" width="114" height="24" rx="12" fill="#162922" stroke="#2ea043" stroke-opacity="0.45"/>
+  <text x="809" y="103" text-anchor="middle" font-size="11.5" font-weight="600" fill="#56d364">23 Sep 2026</text>
+
+  <!-- Row 2 -->
+  <circle cx="44" cy="138" r="8" fill="#3fb950" fill-opacity="0.16"/>
+  <text x="44" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#3fb950">✓</text>
+  <text x="64" y="142" class="sans" font-size="15" font-weight="600" fill="#e6edf3">Web Design</text>
+  <text x="392" y="142" font-size="12.5" fill="#8b949e">CERT, Government of Bangladesh</text>
+  <rect x="752" y="125" width="114" height="24" rx="12" fill="#162922" stroke="#2ea043" stroke-opacity="0.45"/>
+  <text x="809" y="141" text-anchor="middle" font-size="11.5" font-weight="600" fill="#56d364">Certified</text>
+
+  <!-- Row 3 -->
+  <circle cx="44" cy="176" r="8" fill="#3fb950" fill-opacity="0.16"/>
+  <text x="44" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#3fb950">✓</text>
+  <text x="64" y="180" class="sans" font-size="15" font-weight="600" fill="#e6edf3">Getting Started with Cisco Packet Tracer</text>
+  <text x="392" y="180" font-size="12.5" fill="#8b949e">Cisco Networking Academy</text>
+  <rect x="752" y="163" width="114" height="24" rx="12" fill="#162922" stroke="#2ea043" stroke-opacity="0.45"/>
+  <text x="809" y="179" text-anchor="middle" font-size="11.5" font-weight="600" fill="#56d364">05 Jul 2026</text>
+
+  <!-- Divider -->
+  <line x1="34" y1="206" x2="866" y2="206" stroke="#21262d" stroke-width="1"/>
+
+  <!-- CERTIFICATION GOALS -->
+  <text x="34" y="232" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="1.4">CERTIFICATION GOALS</text>
+
+  <!-- Goal 1 -->
+  <circle class="pulse-cyan" cx="44" cy="259" r="5" fill="#38bdf8"/>
+  <text x="64" y="263" class="sans" font-size="14.5" font-weight="600" fill="#c9d1d9">AWS Certified Cloud Practitioner</text>
+  <rect x="774" y="246" width="92" height="24" rx="12" fill="#13263a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="820" y="262" text-anchor="middle" font-size="11.5" font-weight="600" fill="#7dd3fc">Planned</text>
+
+  <!-- Goal 2 -->
+  <circle class="pulse-violet" cx="44" cy="291" r="5" fill="#c084fc"/>
+  <text x="64" y="295" class="sans" font-size="14.5" font-weight="600" fill="#c9d1d9">AWS Certified Solutions Architect – Associate</text>
+  <rect x="774" y="278" width="92" height="24" rx="12" fill="#231838" stroke="#c084fc" stroke-opacity="0.45"/>
+  <text x="820" y="294" text-anchor="middle" font-size="11.5" font-weight="600" fill="#d8b4fe">Planned</text>
+</svg>
